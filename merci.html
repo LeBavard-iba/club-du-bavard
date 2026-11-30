@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bienvenue — Club du Bavard</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Le Club du Bavard ouvre en février 2027. Chaque semaine, je te montre où regarder. Liste d'attente gratuite, 50 places Fondateur.">
+<meta property="og:title" content="Le Club du Bavard — ouverture en février 2027">
+<meta property="og:description" content="Tu bosses, tu te donnes, et tu te sens en retard avec l'argent. Ce n'est pas toi le problème. Liste d'attente gratuite.">
+<style>
+:root{--fond:#0f1115;--carte:#171a21;--texte:#ecebe6;--doux:#a9a79f;--or:#d9b45b;--trait:#2a2e38}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:18px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:640px;margin:0 auto;padding:28px 16px 40px}
+.sur{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--or)}
+h1{font-size:34px;line-height:1.2;margin:14px 0 16px}
+h2{font-size:24px;line-height:1.3;margin:44px 0 12px}
+p{margin:0 0 14px}
+.doux{color:var(--doux)}
+.btn{display:block;text-align:center;background:var(--or);color:#16130b;font:700 18px/1.3 system-ui,sans-serif;text-decoration:none;padding:16px 18px;border-radius:12px;margin:22px 0 8px}
+.btn:hover{filter:brightness(1.08)}
+.sous-btn{font:14px/1.4 system-ui,sans-serif;color:var(--doux);text-align:center;margin:0 0 8px}
+.bloc{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:16px 18px;margin:12px 0}
+.bloc b{display:block;font:700 17px/1.4 system-ui,sans-serif;margin-bottom:4px}
+.fiche{border-left:3px solid var(--or);padding:4px 0 4px 16px;margin:16px 0;color:var(--texte)}
+.fiche small{display:block;color:var(--doux);font:13px/1.5 system-ui,sans-serif;margin-top:6px}
+.prix{font:700 28px/1.3 system-ui,sans-serif;margin:6px 0}
+.jamais p{margin:0 0 6px}
+.signature{margin-top:44px;font-style:italic}
+footer{border-top:1px solid var(--trait);margin-top:40px;padding-top:18px;font:13px/1.6 system-ui,sans-serif;color:var(--doux)}
+footer a{color:var(--doux)}
+</style>
+</head>
+<body>
+<main>
+<div class="sur">Le Club du Bavard · ouverture en février 2027</div>
+<h1>C'est noté. Tu fais partie des premiers.</h1>
+<p>Je te préviens par e-mail avant l'ouverture, avec la date exacte et le prix Fondateur. Pas de relance tous les deux jours, promis.</p>
+<p>Merci pour ta confiance. Ça compte plus que tu ne crois.</p>
+<h2>En attendant, viens au QG.</h2>
+<p>Le QG du Bavard est ouvert sur Telegram. C'est gratuit, et c'est là que je partage déjà une partie de ce que je vois passer.</p>
+<a class="btn" href="https://t.me/leqgdubavard">Rejoindre le QG sur Telegram</a>
+<p class="signature">Ybra, Le Bavard<br>On est <span id="jour">aujourd'hui</span>, aujourd'hui, faites de l'argent.</p>
+<footer><p>Information et formation, pas de conseil en investissement. <a href="./">Retour à la page du Club</a></p></footer>
+</main>
+<script>try{document.getElementById("jour").textContent=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"][new Date().getDay()];}catch(e){}</script>
+</body>
+</html>
